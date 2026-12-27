@@ -1,6 +1,7 @@
 # MotoSim Bench — Modular Motorcycle Dynamics & Control Simulation Workbench
 
 **MotoSim Bench** A non-linear Modular closed-loop motorcycle dynamics & control simulation workbench designed for race engineers, vehicle dynamicists, and control-systems developers. It provides a plug-and-play environment to benchmark traction control models, strategies, thermo-mechanical tire degradation, engine brake logic, tire compounds, rider aggression profiles, and multi-segment racing circuits across single-lap sprints or full multi-lap race distances. 
+
 ![MotoSim Bench Live Demo](assets/motosim_demo.gif)
 
 ---
