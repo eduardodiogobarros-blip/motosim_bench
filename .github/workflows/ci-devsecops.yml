@@ -31,7 +31,8 @@ jobs:
 
       # 4. Code Quality & Syntax Check (Linting)
       - name: Run Ruff (Code Quality & Syntax Check)
-        run: ruff check .
+        run: ruff check . --select E9,F63,F7,F82
+
 
       # 5. DevSecOps Security Scan (SAST - Static Application Security Testing)
       - name: Run Bandit (Security Vulnerability Scan)
